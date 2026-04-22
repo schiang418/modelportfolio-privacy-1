@@ -86,7 +86,7 @@
   <div class="container">
 
     <h1>CycleScope Model Trades</h1>
-    <p class="subtitle">Privacy Policy, Financial Disclaimer &amp; Terms of Service &mdash; Last updated: March 25, 2026</p>
+    <p class="subtitle">Privacy Policy, Financial Disclaimer &amp; Terms of Service &mdash; Last updated: April 22, 2026</p>
 
     <!-- ============================================================ -->
     <h2>Financial Disclaimer</h2>
@@ -141,6 +141,12 @@
         unique Apple user identifier.</li>
       <li><strong>Account Record:</strong> We store your user ID, name, email, and sign-in provider
         in our database to authenticate your sessions.</li>
+      <li><strong>Subscription Status:</strong> If you purchase a Pro subscription, we store your
+        subscription state (active / expired / cancelled), product identifier, and subscription
+        period in our database so the app can unlock paid features.</li>
+      <li><strong>Purchase Receipts:</strong> Apple provides us with a purchase receipt at the time
+        of subscription, which is validated through our subscription processor (RevenueCat). We do
+        not receive or store your Apple ID, payment method, or billing address.</li>
     </ul>
 
     <h3>Information We Do Not Collect</h3>
@@ -166,14 +172,24 @@
         <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
       <li><strong>Polygon.io:</strong> For stock price and chart data. Your personal information
         is not shared with Polygon.io; only stock ticker symbols are sent to retrieve market data.</li>
+      <li><strong>Apple In-App Purchase:</strong> Subscription purchases are processed by Apple.
+        Billing, payment, and renewal are handled entirely by Apple. Subject to
+        <a href="https://www.apple.com/legal/internet-services/itunes/">Apple Media Services Terms</a>.</li>
+      <li><strong>RevenueCat:</strong> We use RevenueCat to manage and validate subscriptions. When
+        you purchase or restore a subscription, your app-assigned user identifier and the Apple
+        purchase receipt are sent to RevenueCat. RevenueCat does not receive your name, email, or
+        payment details. Subject to
+        <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
     </ul>
 
     <h3>Data Storage &amp; Security</h3>
     <p>
-      Your account data is stored in a PostgreSQL database hosted on Railway, a cloud platform with
-      industry-standard security practices. All communication between the app and our servers uses
-      HTTPS encryption. Authentication tokens are stored securely on your device using iOS Keychain
-      (via Expo SecureStore).
+      Your account and subscription data are stored in a PostgreSQL database hosted on Railway, a
+      cloud platform with industry-standard security practices. Subscription metadata (status,
+      product identifier, expiry) is additionally mirrored on RevenueCat's servers for receipt
+      validation. All communication between the app and our servers uses HTTPS encryption.
+      Authentication tokens are stored securely on your device using iOS Keychain (via Expo
+      SecureStore).
     </p>
 
     <h3>Data Retention</h3>
@@ -185,7 +201,9 @@
 
     <h3>Data Sharing</h3>
     <p>
-      We do not sell, rent, or share your personal information with third parties. We may disclose
+      We do not sell, rent, or share your personal information with third parties for marketing
+      purposes. We share limited data with Apple and RevenueCat strictly as payment and subscription
+      processors, as described in the Third-Party Services section above. We may disclose
       information only if required by law or to comply with a legal process.
     </p>
 
@@ -267,6 +285,31 @@
       We may update these terms from time to time. Continued use of the application after changes
       constitutes acceptance of the updated terms.
     </p>
+
+    <h3>Subscriptions &amp; In-App Purchases</h3>
+    <p>
+      CycleScope Model Trades offers an optional <strong>Pro subscription</strong> that unlocks
+      premium features (model portfolios, detailed weekly scans, stock charts, performance
+      analytics). The following terms apply:
+    </p>
+    <ul>
+      <li><strong>Price and duration:</strong> The Pro subscription is $49.99 USD per month and
+        auto-renews monthly until cancelled. Pricing in other currencies is set by Apple's App Store
+        based on your region.</li>
+      <li><strong>Payment:</strong> Payment is charged to your Apple ID at confirmation of purchase.</li>
+      <li><strong>Auto-renewal:</strong> The subscription automatically renews at the end of each
+        billing period unless auto-renewal is turned off at least 24 hours before the end of the
+        current period. Your Apple ID will be charged for renewal within 24 hours before the end of
+        the current period.</li>
+      <li><strong>Managing or cancelling:</strong> You can manage or cancel your subscription at any
+        time from your device's Settings &rarr; Apple ID &rarr; Subscriptions. Cancellation takes
+        effect at the end of the current billing period; no partial refunds are issued for the
+        unused portion of a period.</li>
+      <li><strong>Refunds:</strong> Refund requests are handled by Apple, not by CycleScope. You may
+        request a refund through <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+      <li><strong>Restoring purchases:</strong> If you reinstall the app or switch devices (using
+        the same Apple ID), you can restore your subscription from within the app's Settings screen.</li>
+    </ul>
 
     <!-- ============================================================ -->
     <h2>Contact</h2>
